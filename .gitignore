@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+main.js
+main.js.map
+builds/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Obsidian
+.obsidian/
+data.json
+

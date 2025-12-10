@@ -1,0 +1,12 @@
+{
+	"id": "obsidian-web-importer",
+	"name": "Web Importer",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Import webpages as clean markdown and render live websites or HTML snapshots in codeblocks",
+	"author": "chibashr",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
+

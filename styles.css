@@ -1,0 +1,157 @@
+/* Web Importer Plugin Styles */
+
+.web-importer-error {
+	padding: 10px;
+	background-color: var(--background-modifier-error);
+	color: var(--text-error);
+	border-radius: 4px;
+	margin: 10px 0;
+}
+
+.web-importer-loading {
+	padding: 10px;
+	text-align: center;
+	color: var(--text-muted);
+}
+
+/* Live webpage container */
+.web-importer-live-container {
+	position: relative;
+	width: 100%;
+	margin: 10px 0;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.web-importer-live-iframe {
+	width: 100%;
+	min-height: 400px;
+	border: none;
+	display: block;
+}
+
+/* Snapshot container */
+.web-importer-snapshot-container {
+	position: relative;
+	width: 100%;
+	margin: 10px 0;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.web-importer-snapshot-link {
+	padding: 8px 12px;
+	background-color: var(--background-secondary);
+	border-bottom: 1px solid var(--background-modifier-border);
+	font-size: 0.9em;
+}
+
+.web-importer-snapshot-link a {
+	color: var(--text-accent);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.web-importer-snapshot-link a:hover {
+	text-decoration: underline;
+}
+
+.web-importer-snapshot-iframe {
+	width: 100%;
+	min-height: 400px;
+	border: none;
+	display: block;
+}
+
+/* Dialog styles */
+.modal-content .setting-item {
+	border-top: none;
+}
+
+.modal-content .setting-item-name {
+	font-weight: 600;
+}
+
+/* Autocomplete styles */
+.web-importer-autocomplete-container {
+	position: relative;
+	width: 100%;
+}
+
+.web-importer-autocomplete-input {
+	width: 100%;
+	padding: 6px 10px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	background-color: var(--background-primary);
+	color: var(--text-normal);
+	font-size: 14px;
+}
+
+.web-importer-autocomplete-input:focus {
+	outline: none;
+	border-color: var(--interactive-accent);
+	box-shadow: 0 0 0 2px var(--background-modifier-border-hover);
+}
+
+.web-importer-autocomplete-suggestions {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	background-color: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	max-height: 200px;
+	overflow-y: auto;
+	z-index: 1000;
+	margin-top: 2px;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.web-importer-autocomplete-suggestion {
+	padding: 8px 12px;
+	cursor: pointer;
+	color: var(--text-normal);
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.web-importer-autocomplete-suggestion:last-child {
+	border-bottom: none;
+}
+
+.web-importer-autocomplete-suggestion:hover,
+.web-importer-autocomplete-suggestion.is-selected {
+	background-color: var(--background-modifier-hover);
+}
+
+/* Markdown import warning */
+.web-importer-markdown-warning {
+	padding: 8px 12px;
+	margin: 8px 0;
+	background-color: var(--background-modifier-error);
+	color: var(--text-error);
+	border-radius: 4px;
+	font-size: 0.9em;
+	border-left: 3px solid var(--text-error);
+}
+
+/* Webpage file container */
+.web-importer-webpage-container {
+	position: relative;
+	width: 100%;
+	margin: 10px 0;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.web-importer-webpage-iframe {
+	width: 100%;
+	min-height: 600px;
+	border: none;
+	display: block;
+}
+
