@@ -17,7 +17,9 @@
 		"dev": "node scripts/esbuild.config.mjs",
 		"build": "tsc -noEmit -skipLibCheck && node scripts/esbuild.config.mjs production",
 		"prepublishOnly": "npm run build",
-		"version": "node scripts/version-bump.mjs && git add -A"
+		"version": "node scripts/version-bump.mjs && git add -A",
+		"release": "npm run build && powershell -ExecutionPolicy Bypass -File scripts/create-release.ps1",
+		"release:api": "npm run build && powershell -ExecutionPolicy Bypass -File scripts/publish-release.ps1"
 	},
 	"keywords": [
 		"obsidian",
