@@ -25,3 +25,8 @@ Thumbs.db
 .obsidian/
 data.json
 
+# Release scripts (local automation, not for distribution)
+scripts/create-release.ps1
+scripts/publish-release.ps1
+scripts/quick-release.ps1
+
